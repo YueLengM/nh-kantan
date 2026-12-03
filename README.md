@@ -10,10 +10,10 @@
 ---
 
 ## 下载
-|  GTNH  | Download                                                                                                                 |
-|--------|--------------------------------------------------------------------------------------------------------------------------|
-| 2.9.0+ | [![0.2.0](https://img.shields.io/badge/release-v0.2.2-orange)](https://github.com/YueLengM/nh-kantan/releases/tag/0.2.2) |
-| 2.9.0+ | [![0.1.2](https://img.shields.io/badge/release-v0.1.2-orange)](https://github.com/YueLengM/nh-kantan/releases/tag/0.1.2) |
+| GTNH   | 下载                                                                                                                     | 说明                 |
+|--------|--------------------------------------------------------------------------------------------------------------------------|----------------------|
+| 2.9.0+ | [![0.2.2](https://img.shields.io/badge/release-v0.2.2-orange)](https://github.com/YueLengM/nh-kantan/releases/tag/0.2.2) | 期权版，适合资深人士 |
+| 2.9.0+ | [![0.1.2](https://img.shields.io/badge/release-v0.1.2-orange)](https://github.com/YueLengM/nh-kantan/releases/tag/0.1.2) | 简单版，无需金融知识 |
 
 ---
 
